@@ -47,7 +47,7 @@ The Giver (analyzed 2026-12-09). Anything still marked `(from memory, unverified
 
 ## Signature moves (tools to borrow; to be confirmed with audio)
 1. **Sentence-first flow:** write the thought as a full spoken sentence, then fit it to the beat by squeezing and stretching, instead of writing to a fixed syllable count. *Use:* draft lines as prose, then mark the stresses.
-2. **Off-beat stress (confirmed on The Giver):** put syllables on the "e" and the "a", between the drum hits, not on the snare. Keep the timing tight. *Use:* in a grid line, make sure some `x` attacks fall on steps 3, 7, 11 and 15.
+2. **Off-beat stress (confirmed on The Giver):** put syllables on the "e" and the "a", between the drum hits, not on the snare. Keep the timing tight. *Use:* in a grid line, put most `x` attacks in the 2nd and 4th slot of each group (`.x.x`), the "e" and "a".
 3. **Assonance chains over end rhymes:** carry one vowel sound through several bars, then break it. *Use:* tag vowel families with `[a]`, `[o]` and keep a family running 2–4 bars.
 4. **Bar-line drag:** let the sentence and the rhyme cross into the next bar. *Use:* mark `↳ drag into bar N` at least once per 4 bars.
 5. **Reference as punchline:** a specific historical, literary or local reference lands the line. *Use:* the user's own references (books, local places, family history), never his.
