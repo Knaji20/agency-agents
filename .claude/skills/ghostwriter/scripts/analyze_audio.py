@@ -33,6 +33,7 @@ except ImportError:
 
 STEPS = 16  # 16th notes per 4/4 bar
 HOP = 256   # ~12 ms resolution at 22.05 kHz
+DELTA = 0.07  # onset sensitivity; lower = more onsets (set with --sensitivity)
 
 
 def load(path, start, end):
@@ -73,7 +74,7 @@ def vocal_onsets(y, sr, separate):
     env = librosa.onset.onset_strength(y=y, sr=sr, hop_length=HOP)
     w = max(1, int(0.05 * sr / HOP))  # ignore re-triggers within ~50 ms (one syllable)
     return librosa.onset.onset_detect(onset_envelope=env, sr=sr, hop_length=HOP, units="time",
-                                      backtrack=False, wait=w, pre_max=w, post_max=w, delta=0.2)
+                                      backtrack=False, wait=w, pre_max=w, post_max=w, delta=DELTA)
 
 
 def place(onsets, beats, beat_offset):
@@ -140,8 +141,11 @@ def main():
     ap.add_argument("--end", type=float, default=None, help="seconds")
     ap.add_argument("--beat-offset", type=int, default=0, help="shift bar 1 by N beats")
     ap.add_argument("--bpm-hint", type=float, default=None)
+    ap.add_argument("--sensitivity", type=float, default=DELTA,
+                    help="onset threshold (default 0.07). Raise it if counts look too high, lower it if syllables are missed")
     ap.add_argument("--json", help="also write full results here")
     a = ap.parse_args()
+    globals()["DELTA"] = a.sensitivity
 
     y, sr = load(a.track, a.start, a.end)
     tempo, beats = beat_grid(y, sr, a.bpm_hint)

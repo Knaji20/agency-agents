@@ -29,7 +29,7 @@ The notebook lives inside this skill's folder in the repo. Tell the user when yo
 Be straight with the user about this, because it decides how good the analysis is:
 
 - **You can't stream music or hear a song from its name.** What you know of a famous track comes from training and from text. Treat that as a starting point, not as a measurement.
-- **You can analyze audio files the user gives you** with `scripts/analyze_audio.py`: BPM, a beat grid, and where the voice's syllable attacks fall on a 16-step grid per bar, with density, pocket (ahead of or behind the beat, in ms), triplet feel and rests. An **acapella or vocal stem** gives far better data than a full mix, because drums count as onsets too. If they only have the full song, suggest separating the vocals first (e.g. `pip install demucs && demucs --two-stems=vocals song.mp3`, which needs a large download and takes a few minutes) or run on the mix and say the counts are rough.
+- **You can analyze audio files the user gives you** with `scripts/analyze_audio.py`: BPM, a beat grid, and where the voice's syllable attacks fall on a 16-step grid per bar, with density, pocket (ahead of or behind the beat, in ms), triplet feel and rests. An **acapella or vocal stem** gives far better data than a full mix, because drums count as onsets too. If they only have the full song, suggest separating the vocals first (e.g. `pip install demucs && demucs --two-stems=vocals song.mp3`, which needs a large download and takes a few minutes) If Demucs can't be installed (its model downloads may be blocked), run `python scripts/separate_vocals.py song.mp3 vocals_est.wav`. It's a lighter, rougher separation that treats the repeating loop as background, and works well on sample-based beats. Then pass the result as `--vocals`. As a last resort, run on the mix and say the counts are rough.
 - **Lyrics** can come from the user (pasted) or from the web. Pair the audio's rhythm with the words: line the syllables of each bar up against the grid pattern to work out what lands on the beat.
 - A real ear is the user's. When the numbers and their ear disagree, trust their ear and say what the numbers suggested.
 
@@ -46,6 +46,8 @@ How to read the output:
 - Bar 1 is a guess at the downbeat. If the patterns look shifted (often by half a bar), rerun with `--beat-offset 2` or ask where the "one" is.
 - `pocket_ms` > 0 means behind the beat (laid back), < 0 means ahead (pushing). Within ±8 ms counts as on the grid. Pocket is skipped for triplet bars.
 - `triplet_feel: yes` means the bar fits a triplet grid better than straight 16ths (the "Migos"-type flow, or a sung swing).
+- `--sensitivity` (default 0.07) sets how readily an attack counts. In a dense verse, real rap usually runs 4–7 syllables per second. If the counts are far off that, or off the syllables in the lyrics, adjust it.
+- Split the song into sections by density (intro, verse, hook, outro) before drawing conclusions. A song-wide median mixes the verse with empty bars.
 - Syllable counts are approximate: soft consonants run together, ad-libs and doubles add extra. Sanity-check against the lyrics.
 
 ## Studying an artist

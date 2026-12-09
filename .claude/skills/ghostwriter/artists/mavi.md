@@ -1,8 +1,7 @@
 # Mavi
 
-_Study started 2026-12-09 · Sources: web bios and interviews (cited below) + general knowledge.
-No audio or lyrics analyzed yet. Everything under Sound, Flow and Pen is `(from memory, unverified)`
-until checked against files the user uploads._
+_Study started 2026-12-09 · Sources: web bios and interviews (cited below), general knowledge, and audio of
+The Giver (analyzed 2026-12-09). Anything still marked `(from memory, unverified)` hasn't been checked against audio._
 
 > Notes on how this artist writes and delivers. Quote at most a line or two of real lyrics per song,
 > only to show a technique.
@@ -23,17 +22,17 @@ until checked against files the user uploads._
 - **Critics' description:** a frenetic voice, but composed flows and diction. *Shadowbox* flows carry self-doubt and anxiety (NPR).
 
 ## Sound `(from memory, unverified)`
-- **Tempo range:** mostly slow to mid loops, roughly 70–95 BPM as felt. Measure this.
+- **Tempo range:** The Giver: 140 BPM felt at 70 (measured). Other songs not measured yet.
 - **Voice and tone:** conversational and close to the mic, with a slightly rough edge. Calm on the surface, with urgency underneath.
 - **Rap / sing / chant mix:** mostly rap. Hooks are short or half-sung, and some songs have barely any hook.
 - **Production:** soulful, sample-based loops (soul, jazz, gospel), often hazy or lo-fi, with drums that leave room.
 
 ## Flow `(from memory, unverified)`
-- **Density:** dense. Long run-on sentences packed into the bar, but spoken, not "rapid fire".
-- **Pocket:** loose, sitting around and behind the grid rather than locked to the kick and snare. The words follow the sentence, not the drums.
+- **Density:** dense. Long run-on sentences packed into the bar, but spoken, not "rapid fire". *Measured on The Giver: ~5 syllables/s in the verse, ~16–18 per half-time bar.*
+- **Pocket:** loose, sitting around and behind the grid rather than locked to the kick and snare. The words follow the sentence, not the drums. *Measured on The Giver: ~12 ms behind, and he floats between triplet and straight grids.*
 - **Stress placement:** stresses often fall on the "&" and on the a's, not just on beats 2 and 4, which gives a tumbling, off-balance feel.
 - **Bar lines:** thoughts regularly run across bar lines and 4-bar blocks. Rhymes often land mid-bar.
-- **Breath:** long phrases, then a short reset. Few dramatic rests.
+- **Breath:** long phrases, then a short reset. Few dramatic rests. *Measured on The Giver: verse gaps rarely exceed 2 sixteenths.*
 - **Switch-ups:** subtle shifts in speed (sudden runs of 16ths inside a relaxed bar) rather than full grid changes.
 
 ## Pen `(from memory, unverified)`
@@ -58,11 +57,19 @@ until checked against files the user uploads._
 Songs the user picked to study (favorites, front to back): **The Giver**, **Self Love**, **5 Minutes Writing from the Bottom**.
 Still needed: audio for all three (an acapella or stem is best) and lyrics for Self Love and 5 Minutes.
 
+### The Giver — measured (audio: official video MP3, 2:27)
+Source: full mix + a rough vocal estimate (`separate_vocals.py`; Demucs was unavailable). Treat the numbers as ±1 syllable per bar.
+- **Tempo:** 139.7 BPM, felt in half time at about 70 (one half-time bar ≈ 3.4 s).
+- **Shape by density:** intro 0:03–0:17 (light, ~2.8 attacks/s) · **verse 0:17–1:26** (dense: ~9 attacks per 140-BPM bar, ~5.2/s, about 18 per half-time bar) · middle 1:26–1:48 (~2.9/s, hook-like) · outro 1:48–end (sparse, ~1.8/s, mostly the sample). So the song is one long verse of about 20 half-time bars, framed by a light intro and outro. The verse-heavy shape is confirmed.
+- **Pocket:** about 12 ms behind the beat in the verse (laid back), with wide bar-to-bar swings. That is consistent with a loose, conversational placement.
+- **Grid:** 27 of the 40 verse bars fit a triplet grid better than straight 16ths, and the rest are straight. He floats between grids rather than locking into one. This backs up "sentence-first flow".
+- **Rests:** in the verse the longest gap is usually 1–2 sixteenths. He barely stops, with only short resets.
+- Not yet located: where the highlighted lines below sit in the song (needs a timestamp from the user).
+
 ### The Giver — 4-bar passage the user highlighted (lyrics pasted by the user)
-BPM: not measured · source: lyrics only, no audio yet
+Fit with the audio: 15–16 syllables per line against about 18 attacks per half-time bar means **each line ≈ one half-time bar** (two 140-BPM bars), close to straight 16ths at a 70 feel.
 Quote: "She loves me, she loves me not, I'll find you in another's eyes"
 Counts: 15 · 16 · 15 · 16 syllables per line. Every line splits into two halves of about 8 syllables at a mid-line pause.
-Hypothesis to check with audio: each line is one bar of near-straight 16ths, with a breath at the split. It could also be 2 bars per line at a slower feel.
 Notes:
 - **End rhyme:** one vowel, long "I" (/aɪ/), on all four line ends, and it echoes inside the lines too ("I'll find", "life", "isle", "mine", "bride", "I"). Close to 10 long-I sounds in 4 lines.
 - **Three vowel families interlocking:** "uh" (loves, another, other, trudge, among, flung), "oo" (whom, you, loopin', moon) and the long-I end chain. The density comes from vowels, not from multis stacked at the line ends.
