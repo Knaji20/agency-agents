@@ -29,7 +29,7 @@ The Giver (analyzed 2026-12-09). Anything still marked `(from memory, unverified
 
 ## Flow `(from memory, unverified)`
 - **Density:** dense. Long run-on sentences packed into the bar, but spoken, not "rapid fire". *Measured on The Giver: ~5 syllables/s in the verse, ~16–18 per half-time bar.*
-- **Pocket:** loose, sitting around and behind the grid rather than locked to the kick and snare. The words follow the sentence, not the drums. *Measured on The Giver: ~12 ms behind, and he floats between triplet and straight grids.*
+- **Pocket:** loose-sounding, rather than locked to the kick and snare. The words follow the sentence, not the drums. *Measured on The Giver (clean stem): precise, ~0 ms off the 16ths. The float comes from putting syllables on the "e" and "a" (57–62%) and sliding into triplets, not from dragging late.*
 - **Stress placement:** stresses often fall on the "&" and on the a's, not just on beats 2 and 4, which gives a tumbling, off-balance feel.
 - **Bar lines:** thoughts regularly run across bar lines and 4-bar blocks. Rhymes often land mid-bar.
 - **Breath:** long phrases, then a short reset. Few dramatic rests. *Measured on The Giver: verse gaps rarely exceed 2 sixteenths.*
@@ -47,7 +47,7 @@ The Giver (analyzed 2026-12-09). Anything still marked `(from memory, unverified
 
 ## Signature moves (tools to borrow; to be confirmed with audio)
 1. **Sentence-first flow:** write the thought as a full spoken sentence, then fit it to the beat by squeezing and stretching, instead of writing to a fixed syllable count. *Use:* draft lines as prose, then mark the stresses.
-2. **Off-beat stress:** put key stressed syllables on the "&" or the "a", not on the snare. *Use:* in a grid line, make sure some `x` attacks fall on steps 3, 7, 11 and 15.
+2. **Off-beat stress (confirmed on The Giver):** put syllables on the "e" and the "a", between the drum hits, not on the snare. Keep the timing tight. *Use:* in a grid line, make sure some `x` attacks fall on steps 3, 7, 11 and 15.
 3. **Assonance chains over end rhymes:** carry one vowel sound through several bars, then break it. *Use:* tag vowel families with `[a]`, `[o]` and keep a family running 2–4 bars.
 4. **Bar-line drag:** let the sentence and the rhyme cross into the next bar. *Use:* mark `↳ drag into bar N` at least once per 4 bars.
 5. **Reference as punchline:** a specific historical, literary or local reference lands the line. *Use:* the user's own references (books, local places, family history), never his.
@@ -58,13 +58,15 @@ Songs the user picked to study (favorites, front to back): **The Giver**, **Self
 Still needed: audio for all three (an acapella or stem is best) and lyrics for Self Love and 5 Minutes.
 
 ### The Giver — measured (audio: official video MP3, 2:27)
-Source: full mix + a rough vocal estimate (`separate_vocals.py`; Demucs was unavailable). Treat the numbers as ±1 syllable per bar.
+Source: Demucs vocal stem + instrumental stem (clean separation). The beat grid was checked on the instrumental: drums land exactly on the beats, so the grid phase is right.
 - **Tempo:** 139.7 BPM, felt in half time at about 70 (one half-time bar ≈ 3.4 s).
-- **Shape by density:** intro 0:03–0:17 (light, ~2.8 attacks/s) · **verse 0:17–1:26** (dense: ~9 attacks per 140-BPM bar, ~5.2/s, about 18 per half-time bar) · middle 1:26–1:48 (~2.9/s, hook-like) · outro 1:48–end (sparse, ~1.8/s, mostly the sample). So the song is one long verse of about 20 half-time bars, framed by a light intro and outro. The verse-heavy shape is confirmed.
-- **Pocket:** about 12 ms behind the beat in the verse (laid back), with wide bar-to-bar swings. That is consistent with a loose, conversational placement.
-- **Grid:** 27 of the 40 verse bars fit a triplet grid better than straight 16ths, and the rest are straight. He floats between grids rather than locking into one. This backs up "sentence-first flow".
-- **Rests:** in the verse the longest gap is usually 1–2 sixteenths. He barely stops, with only short resets.
-- Not yet located: where the highlighted lines below sit in the song (needs a timestamp from the user).
+- **Shape:** intro 0:03–0:17 (almost no vocal) · **verse, part A, 0:17–0:58** (24 bars at 140, about 12 half-time bars; ~8 syllables per 140-bar, **4.7 syl/s**) · **verse, part B, 0:58–1:29** (lighter, ~3.0 syl/s, longer gaps: he opens up space) · tail 1:29–1:51 (sparse, ~1.6/s) · outro (scattered vocal bits, ~1.9/s). One long verse that thins out, with no big hook.
+- **Density check against the lyrics:** the user's 15–16-syllable lines ÷ one half-time bar (3.4 s) ≈ 4.5 syl/s, which matches part A's 4.7 syl/s. So **each line ≈ one half-time bar**.
+- **Pocket:** about 0 ms (-1 to +4) against the nearest 16th. He's precise, not dragging. *(An earlier rough-separation run said "12 ms behind". That was wrong, an artifact of the rough method.)*
+- **Off-beat placement (key finding):** 57% of verse A attacks and 62% of verse B attacks land on the **"e" and "a"** 16ths (between the beat and the "&"), not on the beat or the "&". A typical 8th-note flow at this density would sit mostly on beats and &'s. Typical verse-A bars read `.x.x .x.x .x.x x..x`: a stream of syllables placed a 16th off the main pulse. This is where his "floating" feel comes from: precise timing, but **between** the drums.
+- **Grid:** about two-thirds of bars fit triplets better than straight 16ths. With the off-beat skew, he slides between straight off-beats and triplet runs.
+- **Rests:** part A gaps are usually ≤2 sixteenths (near-constant flow). Part B gaps are ~4 (more breathing room as the verse winds down).
+- Not yet located: where the highlighted lines below sit (needs a timestamp).
 
 ### The Giver — 4-bar passage the user highlighted (lyrics pasted by the user)
 Fit with the audio: 15–16 syllables per line against about 18 attacks per half-time bar means **each line ≈ one half-time bar** (two 140-BPM bars), close to straight 16ths at a 70 feel.
