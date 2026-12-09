@@ -55,12 +55,27 @@ until checked against files the user uploads._
 6. **Simplify the hook:** a plain, repeated phrase against dense verses (from his "power of simplification" comment).
 
 ## Song breakdowns
-_None yet. Waiting for audio and lyrics. For each song, bring the song file (an acapella or stem is better)
-and the lyrics for one verse. The analyzer gives BPM, the grid, pocket and density, and the lyrics get
-lined up to it, replacing the guesses above._
+Songs the user picked to study (favorites, front to back): **The Giver**, **Self Love**, **5 Minutes Writing from the Bottom**.
+Still needed: audio for all three (an acapella or stem is best) and lyrics for Self Love and 5 Minutes.
+
+### The Giver — 4-bar passage the user highlighted (lyrics pasted by the user)
+BPM: not measured · source: lyrics only, no audio yet
+Quote: "She loves me, she loves me not, I'll find you in another's eyes"
+Counts: 15 · 16 · 15 · 16 syllables per line. Every line splits into two halves of about 8 syllables at a mid-line pause.
+Hypothesis to check with audio: each line is one bar of near-straight 16ths, with a breath at the split. It could also be 2 bars per line at a slower feel.
+Notes:
+- **End rhyme:** one vowel, long "I" (/aɪ/), on all four line ends, and it echoes inside the lines too ("I'll find", "life", "isle", "mine", "bride", "I"). Close to 10 long-I sounds in 4 lines.
+- **Three vowel families interlocking:** "uh" (loves, another, other, trudge, among, flung), "oo" (whom, you, loopin', moon) and the long-I end chain. The density comes from vowels, not from multis stacked at the line ends.
+- **Multi chain on a repeated word:** "another's eyes / another life / other side": the same "-other + I" sound shifted 3 times.
+- **Parallel questions:** lines 3 and 4 open with "With whom… / For whom…", two rhetorical questions in the same shape. The repetition makes it feel like an argument with himself.
+- **Homophone:** "trudge the isle" puts "isle" (island) in place of "aisle" (wedding). Walking down the aisle becomes trudging an island alone. "Trudge" turns the wedding walk heavy.
+- **Folk ritual opener:** it starts from the petal-picking game ("loves me, loves me not"), so the listener is in immediately, then it turns adult (another life, a bride).
+- **Grand image to close:** the last half-line jumps to cosmic scale ("the moon I flung among the skies"). The giver's gift is huge, which sets up the hurt.
+- **Compressed grammar:** "if wasn't mine" drops a word to keep the rhythm. Spoken rhythm beats correct grammar.
+Takeaway (tools): (1) pick one end vowel and run it for 4+ lines, inside the lines too. (2) Run a second vowel family through the middles. (3) Ask parallel questions to show inner conflict. (4) Open on a familiar ritual and turn it. (5) Close a section on a big image. (6) Use a homophone that holds two scenes at once.
 
 ## How to blend this into the user's voice
-- What fits `_me.md`: (fill in once `_me.md` exists)
+- What fits `_me.md`: introspective, feelings-first writing. His habit of approaching pain through images and questions, not confession, suits the user's goal of being vulnerable without oversharing.
 - What to avoid copying: his specific references (his family, Charlotte and Howard life), his song titles and phrases, and his ad-libs. Borrow the *moves*, not the material.
 
 ## Sources
